@@ -19,21 +19,21 @@ export default function AcademicJourney() {
   const timeline = [
     {
       year: "2024–Present",
-      role: "Master’s Degree",
-      detail: "Ongoing (Foreign Politics focus)",
-      place: "Gauhati University",
-    },
-    {
-      year: "2021–2024",
-      role: "Bachelor’s Degree",
+      role: "Master's Degree",
       detail: "Political Science",
       place: "Gauhati University",
     },
     {
+      year: "2021–2024",
+      role: "Bachelor's Degree",
+      detail: "Political Science",
+      place: "Dibrugarh University",
+    },
+    {
       year: "Ongoing",
       role: "Research Interests",
-      detail: "International Relations & Strategic Studies",
-      place: "Independent",
+      detail: "International Relations & Strategic Studies (Independent)",
+      place: "Primary Theme: The Administrative Implementation of Foreign Policy",
     },
   ];
 

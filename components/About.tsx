@@ -18,11 +18,14 @@ export default function About() {
   }, []);
 
   const keywords = [
-    "Diplomacy",
-    "Geopolitics",
-    "Power Structures",
-    "International Law",
-    "Conflict Resolution",
+    "International Relations",
+    "Strategic Studies",
+    "Foreign Policy Implementation",
+    "Public Administration",
+    "Act East Policy",
+    "Regional Connectivity",
+    "Bureaucratic Coordination",
+    "State Capacity",
   ];
 
   return (
@@ -56,13 +59,15 @@ export default function About() {
             The Thinker
           </h2>
           <p className="reveal editorial-text text-2xl md:text-4xl font-light leading-relaxed text-text-primary">
-            I am a postgraduate student deeply interested in how nations
-            negotiate power, ideology, and survival in an interconnected world.
+            I am a postgraduate student deeply interested in the administrative
+            dimensions of strategic statecraft and how bureaucratic efficiency
+            dictates the success of foreign policy.
           </p>
           <p className="reveal font-sans text-lg text-text-secondary leading-relaxed max-w-xl">
-            My academic focus lies in foreign politics, diplomacy, and global
-            conflict analysis. I strive to decode the unseen mechanisms that
-            drive international relations.
+            My research explores the intersection between International Relations
+            and Public Administration, focusing on the 'Act East' policy and how
+            regional governance frameworks translate diplomatic strategy into
+            infrastructure and security outcomes.
           </p>
         </div>
 
